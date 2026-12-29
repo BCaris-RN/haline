@@ -8,3 +8,6 @@ output/
 .env.*
 !.env.example
 *.tsbuildinfo
+
+# Local secrets and settings
+**/.claude/settings.local.json
